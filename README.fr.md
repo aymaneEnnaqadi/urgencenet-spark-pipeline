@@ -20,19 +20,7 @@ Tout fonctionne en local avec Docker Compose : un cluster Spark, Kafka, MinIO et
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    P["producer.py<br/>événements simulés"] -->|"direct, 20 événements/s"| K["Kafka<br/>3 partitions"]
-    P -->|"50 000 événements"| BH[("Bronze<br/>history")]
-    K --> SS["Spark<br/>Structured Streaming"]
-    SS --> BR[("Bronze<br/>raw JSON")]
-    SS --> SC[("Silver<br/>Parquet")]
-    SS --> G[("Gold<br/>Delta KPIs")]
-    BH --> SB["Spark batch<br/>RDD / DataFrames"]
-    SB --> SH[("Silver<br/>Parquet")]
-    SH --> GR["GraphFrames (Python)<br/>GraphX (Scala)"]
-    GR --> GA[("Gold<br/>graph analysis")]
-```
+<img src="screens/architecture_fr.png" alt="Architecture : producteur, Kafka, Spark, lake Bronze/Silver/Gold, analyse de graphes">
 Stockage : MinIO (compatible S3). Chaque requête de streaming a son propre checkpoint dans le lake.
 
 ## Contenu du projet
@@ -81,7 +69,7 @@ Environ 5 % des événements arrivent avec jusqu'à 15 minutes de retard. Avec u
 ### Dans Spark
 Les 40 hôpitaux sont copiés sur chaque worker (broadcast), donc la jointure ne demande aucun shuffle :
 
-<img src="screens/partie3_sql_plan_join.png" width="560" alt="Plan Spark SQL avec un broadcast hash join">
+<img src="screens/partie3_sql_plan_join_crop.png" width="560" alt="Plan Spark SQL avec un broadcast hash join">
 
 Les autres captures sont dans [screens/](screens).
 
