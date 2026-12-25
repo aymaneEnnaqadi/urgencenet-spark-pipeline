@@ -1,0 +1,40 @@
+{"facility_id": "F-001", "name": "CHU UrgenceNet Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 665, "latitude": 33.61779, "longitude": -7.59952}
+{"facility_id": "F-002", "name": "Hôpital régional Atlas Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 162, "latitude": 33.53024, "longitude": -7.58541}
+{"facility_id": "F-003", "name": "Clinique Al Amal Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 86, "latitude": 33.58128, "longitude": -7.54803}
+{"facility_id": "F-004", "name": "Centre de santé Les Oliviers Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 11, "latitude": 33.52675, "longitude": -7.59564}
+{"facility_id": "F-005", "name": "Hôpital régional Ennakhil Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 167, "latitude": 33.54707, "longitude": -7.5839}
+{"facility_id": "F-006", "name": "Clinique Al Wafa Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 47, "latitude": 33.60569, "longitude": -7.62662}
+{"facility_id": "F-007", "name": "Centre de santé Les Orangers Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 12, "latitude": 33.58606, "longitude": -7.5807}
+{"facility_id": "F-008", "name": "Hôpital régional Ibn Khaldoun Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 165, "latitude": 33.58071, "longitude": -7.59933}
+{"facility_id": "F-009", "name": "Clinique Al Massira Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 68, "latitude": 33.52766, "longitude": -7.55315}
+{"facility_id": "F-010", "name": "Centre de santé Les Palmiers Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 14, "latitude": 33.56491, "longitude": -7.58493}
+{"facility_id": "F-011", "name": "Hôpital régional Argana Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 296, "latitude": 33.55385, "longitude": -7.55739}
+{"facility_id": "F-012", "name": "Clinique Al Baraka Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 63, "latitude": 33.53331, "longitude": -7.58188}
+{"facility_id": "F-013", "name": "Centre de santé Les Jasmins Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 11, "latitude": 33.56024, "longitude": -7.58423}
+{"facility_id": "F-014", "name": "Hôpital régional Essalam Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 166, "latitude": 33.57944, "longitude": -7.5771}
+{"facility_id": "F-015", "name": "CHU UrgenceNet Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 754, "latitude": 34.03804, "longitude": -6.84824}
+{"facility_id": "F-016", "name": "Hôpital régional Atlas Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 230, "latitude": 34.01656, "longitude": -6.79866}
+{"facility_id": "F-017", "name": "Clinique Al Amal Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 86, "latitude": 33.99998, "longitude": -6.81156}
+{"facility_id": "F-018", "name": "Centre de santé Les Oliviers Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 12, "latitude": 33.97819, "longitude": -6.86098}
+{"facility_id": "F-019", "name": "Hôpital régional Ennakhil Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 276, "latitude": 34.05751, "longitude": -6.81806}
+{"facility_id": "F-020", "name": "Clinique Al Wafa Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 76, "latitude": 34.0309, "longitude": -6.88368}
+{"facility_id": "F-021", "name": "Centre de santé Les Orangers Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 21, "latitude": 34.01181, "longitude": -6.81529}
+{"facility_id": "F-022", "name": "Hôpital régional Ibn Khaldoun Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 188, "latitude": 34.06333, "longitude": -6.84883}
+{"facility_id": "F-023", "name": "Clinique Al Massira Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 49, "latitude": 34.04646, "longitude": -6.8337}
+{"facility_id": "F-024", "name": "Centre de santé Les Palmiers Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 15, "latitude": 34.00401, "longitude": -6.85598}
+{"facility_id": "F-025", "name": "Hôpital régional Atlas Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 277, "latitude": 31.63699, "longitude": -7.98538}
+{"facility_id": "F-026", "name": "Clinique Al Amal Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 51, "latitude": 31.67347, "longitude": -7.98359}
+{"facility_id": "F-027", "name": "Centre de santé Les Oliviers Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 7, "latitude": 31.58507, "longitude": -7.96085}
+{"facility_id": "F-028", "name": "Hôpital régional Ennakhil Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 315, "latitude": 31.63679, "longitude": -7.96288}
+{"facility_id": "F-029", "name": "Clinique Al Wafa Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 97, "latitude": 31.60746, "longitude": -7.99242}
+{"facility_id": "F-030", "name": "Centre de santé Les Orangers Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 16, "latitude": 31.58126, "longitude": -7.98483}
+{"facility_id": "F-031", "name": "CHU UrgenceNet Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CHU", "beds": 586, "latitude": 31.64009, "longitude": -7.98163}
+{"facility_id": "F-032", "name": "Hôpital régional Ibn Khaldoun Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 205, "latitude": 31.65582, "longitude": -8.01807}
+{"facility_id": "F-033", "name": "CHU UrgenceNet Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CHU", "beds": 626, "latitude": 35.74879, "longitude": -5.79232}
+{"facility_id": "F-034", "name": "Hôpital régional Atlas Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 277, "latitude": 35.71706, "longitude": -5.83908}
+{"facility_id": "F-035", "name": "Clinique Al Amal Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 110, "latitude": 35.73678, "longitude": -5.87031}
+{"facility_id": "F-036", "name": "Centre de santé Les Oliviers Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 18, "latitude": 35.7954, "longitude": -5.85616}
+{"facility_id": "F-037", "name": "Hôpital régional Ennakhil Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 256, "latitude": 35.80765, "longitude": -5.81573}
+{"facility_id": "F-038", "name": "Clinique Al Wafa Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 88, "latitude": 35.80477, "longitude": -5.86891}
+{"facility_id": "F-039", "name": "Centre de santé Les Orangers Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 10, "latitude": 35.72413, "longitude": -5.81815}
+{"facility_id": "F-040", "name": "Hôpital régional Ibn Khaldoun Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 153, "latitude": 35.7575, "longitude": -5.82509}

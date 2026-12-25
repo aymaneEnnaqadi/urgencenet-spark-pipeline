@@ -1,0 +1,13 @@
+# Generated: python producer.py --mode file --n 50000
+data/urgences_history.jsonl
+
+# Jupyter, Spark, Python
+.ipynb_checkpoints/
+.Trash-*/
+Untitled*.ipynb
+spark-warehouse/
+metastore_db/
+derby.log
+__pycache__/
+
+.DS_Store
